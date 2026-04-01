@@ -1,0 +1,13 @@
+[project]
+name = "e-commerce-backend-api"
+version = "0.1.0"
+description = "e-commerce-backend-api project"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.135.2",
+    "mysql-connector-python>=9.6.0",
+    "pydantic[email]>=2.12.5",
+    "sqlalchemy>=2.0.48",
+    "uvicorn>=0.42.0",
+]
